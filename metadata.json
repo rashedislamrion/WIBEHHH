@@ -1,0 +1,8 @@
+{
+  "name": "PEPTIQUES HARITAKI – Third Eye",
+  "description": "Support the 0.1-gram organ at the center of your brain that governs sleep, dreams, circadian rhythm, and clarity with PEPTIQUES HARITAKI – Third Eye.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
